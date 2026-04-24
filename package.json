@@ -1,0 +1,9 @@
+{
+  "name": "letter-to-future-self",
+  "version": "1.0.0",
+  "description": "未来の自分への手紙 - App #40 of 100 Web Apps Challenge",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  }
+}
